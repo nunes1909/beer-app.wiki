@@ -1,0 +1,36 @@
+# Um pouco sobre a Arquitetura:
+![BeerAppArch](https://user-images.githubusercontent.com/80295127/201788180-75e5765a-76dd-4efc-942b-0ef6ac003b7e.jpg)
+- **Módulo View:**
+  - É a camada onde ficam os componentes de UI da aplicação, como:
+    - Activities, Fragments, Dialogs, ViewModels, etc...
+- **Módulo Domain:**
+  - É onde fica a regra de negócio da aplicação.
+  - Nesta camada ficam:
+    - As Models principais.
+    - Casos de Uso e suas implementações.
+    - Respository Interface, que é implementada na camada Data.
+- **Módulo Data:**
+  - É a camada responsável por decidir se os dados vão ser buscados/levados para Local ou Remote.
+  - Nesta camada ficam: 
+    - Repository Implementação, que é a implementação da interface localizada na Domain.
+    - Data Store interface.
+    - Data Store Implementação, que basicamente é a implementação que decide qual Data Source buscar/levar os dados.
+      - Decide entre Data Source Remote ou Local.
+    - Data Source interface.
+- **Módulo Remote:**
+  - É nesta camada onde está a fonte de dados da <a href="https://punkapi.com/documentation/v2">Punk Api</a>.
+  - Aqui está toda a configuração de network da aplicação.
+  - Aqui está toda a implementação da API referente as Beers (cervejas).
+  - Aqui está toda a implementação do Firebase:
+    - Cadastro e Autenticação de usuários com Firebase Authentication.
+    - Persistência de dados com Cloud Firestore.
+- **Módulo Strategy:**
+  - Esse modulo foi criado exclusivamente para manter de forma centralizada alguns recursos utilizados no projeto:
+    - Classe de recursos `ResourceState`
+    - Arquivo geral de constantes utilizadas em todo o projeto, por todas as camadas.
+- **Informações gerais:**
+  - Cada camada possui os seus respectivos Models.
+  - Cada camada possui os seus respectivos Mappers, com exceção da Domain.
+    - A Domain possui somente a regra de negócio da aplicação.
+    - São as camadas View e Data que são responsáveis em transformar os dados para o tipo esperado na Domain.
+  - Cada camada é responsável por unir os seus Módulos Koin, e a camada View é responsável por unir todas na Application.
