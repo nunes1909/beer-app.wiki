@@ -1,17 +1,17 @@
 # Imagens:
 ### Login:
-<img width=300px src="https://user-images.githubusercontent.com/80295127/201791668-e49221b5-a951-4e51-86b3-9fd2e76f4392.png"/><br>
+<img width=300px src="https://user-images.githubusercontent.com/80295127/202071127-b5ebcc82-f78b-492a-95c8-cbd022b96eb1.png"/><br>
 ### Cadastro:
-<img width=300px src="https://user-images.githubusercontent.com/80295127/201791858-021fe3a1-ebaa-4886-92ee-240a228eab63.png"/><br>
+<img width=300px src="https://user-images.githubusercontent.com/80295127/202071131-2752585a-9f26-4387-a75a-8463105939ee.png"/><br>
 ### Beers:
-<img width=300px src="https://user-images.githubusercontent.com/80295127/201791901-bf8f8935-7185-4f32-aff9-66cdeb26d09e.png"/><br>
+<img width=300px src="https://user-images.githubusercontent.com/80295127/202071134-a3d1e49a-ce88-456e-94d6-80e610af8ecf.png"/><br>
 ### Detalhes:
-<img width=300px src="https://user-images.githubusercontent.com/80295127/201791933-daff2e75-61e7-46b5-8bf8-41f772e37ca3.png"/><br>
+<img width=300px src="https://user-images.githubusercontent.com/80295127/202071135-d0d999a4-3bce-44e1-947e-b9eb1ecfc5af.png"/><br>
 <br>
-<img width=300px src="https://user-images.githubusercontent.com/80295127/201791950-f09d04b8-ce4b-49aa-8325-3b490a27ed92.png"/><br>
+<img width=300px src="https://user-images.githubusercontent.com/80295127/202071137-c1312768-c89d-4a61-8196-0ff37a4a593c.png"/><br>
 ### Favoritos:
-<img width=300px src="https://user-images.githubusercontent.com/80295127/201791964-ff2165b1-5923-439e-8cb5-0cee993d0c1a.png"/><br>
+<img width=300px src="https://user-images.githubusercontent.com/80295127/202071140-80039ded-2d99-477b-9cfb-31bf9fbf5fea.png"/><br>
 ### Conta:
-<img width=300px src="https://user-images.githubusercontent.com/80295127/201791979-753958b7-fd50-4eb0-b37d-56783d72478f.png"/><br>
+<img width=300px src="https://user-images.githubusercontent.com/80295127/202071142-b6a90fef-a376-48e2-95f7-c985bfc7b90d.png"/><br>
 ### Edição Conta:
-<img width=300px src="https://user-images.githubusercontent.com/80295127/201791993-52ddc616-de19-4f74-a170-cbe855500999.png"/><br>
+<img width=300px src="https://user-images.githubusercontent.com/80295127/202071147-812a65ea-a2cf-45fb-b527-08f4d4674854.png"/><br>
