@@ -1,4 +1,3 @@
-# Um pouco sobre as Features:
 - **Feature de Cadastro.**
    - Nesta feature é possível cadastrar usuários utilizando um E-mail e Senhas.
    - Nesta feature existem validações:
