@@ -1,4 +1,3 @@
-# Um pouco sobre a Arquitetura:
 ![BeerAppArch](https://user-images.githubusercontent.com/80295127/201788180-75e5765a-76dd-4efc-942b-0ef6ac003b7e.jpg)
 - **Módulo View:**
   - É a camada onde ficam os componentes de UI da aplicação, como:
